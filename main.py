@@ -9,8 +9,8 @@ if sys.stdout is None:  # running windowless with pythonw
     sys.stdout = sys.stderr = open("log.txt", "a", encoding="utf-8", buffering=1)
 
 PORT = os.environ.get("ARDUINO_PORT", "COM3")
-ADDRESS = os.environ.get("MAIL_ADRES")
-PASSWORD = os.environ.get("MAIL_SIFRE")
+ADDRESS = os.environ.get("MAIL_ADDRESS")
+PASSWORD = os.environ.get("MAIL_PASSWORD")
 URL = "http://127.0.0.1:5001"
 
 messages, status, mail_new = [], "Connecting...", False
